@@ -13,7 +13,7 @@ focused on **backend development** and getting into **embedded systems**.
 - **Databases:** MariaDB / MySQL
 - **Tools:** Linux, Git, Traefik, LaTeX
 
-📫 [LinkedIn](https://www.linkedin.com/in/hubert-m-074785410) · [hubertmadalinski@proton.me]
+📫 [LinkedIn](https://www.linkedin.com/in/hubertmadalinski/) · [hubertmadalinski@proton.me]
 
 <!--
 **Walencjusz14/Walencjusz14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
