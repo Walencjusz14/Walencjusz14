@@ -1,4 +1,4 @@
-# Hi, I'm [Imię] 👋
+# Hi, I'm Hubert 👋
 
 First-year **Applied Computer Science** student at **Lodz University of Technology**,
 focused on **backend development** and getting into **embedded systems**.
@@ -13,7 +13,7 @@ focused on **backend development** and getting into **embedded systems**.
 **Databases:** MariaDB / MySQL
 **Tools:** Linux, Git, Traefik, LaTeX
 
-📫 [LinkedIn](https://www.linkedin.com/in/hubert-m-074785410) · [e-mail]
+📫 [LinkedIn](https://www.linkedin.com/in/hubert-m-074785410) · [hubertmadalinski@proton.me]
 
 <!--
 **Walencjusz14/Walencjusz14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
