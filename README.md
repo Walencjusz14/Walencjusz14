@@ -11,7 +11,7 @@ focused on **backend development** and getting into **embedded systems**.
 ### Tech
 - **Languages:** C++, JavaScript, HTML/CSS
 - **Databases:** MariaDB / MySQL
-- **Tools:** Linux, Git, Traefik, LaTeX
+- **Tools:** Linux, Git, Traefik, LaTeX, Claude Code, Ollama
 - **Cloud & virtualization:** Azure, oVirt
 
 📫 [LinkedIn](https://www.linkedin.com/in/hubertmadalinski/) · [hubertmadalinski@proton.me]
