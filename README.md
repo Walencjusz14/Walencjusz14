@@ -9,9 +9,9 @@ focused on **backend development** and getting into **embedded systems**.
 - 🔧 Currently learning Go for backend services
 
 ### Tech
-**Languages:** C++, JavaScript, HTML/CSS
-**Databases:** MariaDB / MySQL
-**Tools:** Linux, Git, Traefik, LaTeX
+- **Languages:** C++, JavaScript, HTML/CSS
+- **Databases:** MariaDB / MySQL
+- **Tools:** Linux, Git, Traefik, LaTeX
 
 📫 [LinkedIn](https://www.linkedin.com/in/hubert-m-074785410) · [hubertmadalinski@proton.me]
 
