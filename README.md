@@ -14,7 +14,7 @@ focused on **backend development** and getting into **embedded systems**.
 - **Tools:** Linux, Git, Traefik, LaTeX, Claude Code, Ollama
 - **Cloud & virtualization:** Azure, oVirt
 
-📫 [LinkedIn](https://www.linkedin.com/in/hubertmadalinski/) · [email](hubertmadalinski@proton.me)
+📫 [LinkedIn](https://www.linkedin.com/in/hubertmadalinski/) · [hubertmadalinski@proton.me]
 
 <!--
 **Walencjusz14/Walencjusz14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
