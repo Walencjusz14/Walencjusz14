@@ -5,7 +5,6 @@ focused on **backend development** and getting into **embedded systems**.
 
 ### What I do
 - 🐧 Daily driver: Arch Linux, Neovim, zsh – configs in [dotfiles](link-do-repo)
-- 🖥️ Self-hosting: Debian home server with Traefik as reverse proxy and VPN access
 - 🔧 Currently learning Go for backend services
 
 ### Tech
